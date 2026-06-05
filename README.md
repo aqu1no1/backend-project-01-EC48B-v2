@@ -2,6 +2,13 @@
 
 Projeto evoluído para uma API REST com **Express.js**, **JWT** e **MongoDB**, baseado no backend-project-01 original.
 
+##  Equipe
+
+| Nome | RA |
+|------|----|
+| Mauricio Alves de Aquino | 2564556 |
+| Leonardo Pereira Jorge | 2503689 |
+
 ---
 
 ## Tecnologias
